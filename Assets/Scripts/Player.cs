@@ -45,7 +45,7 @@ public class Player : MonoBehaviour
     private Rigidbody2D rb;
     private Animator animator;
     
-
+    
     [Header("Player Attack")]
     [SerializeField] private Transform attackPoint;
     public float attackRadius = 1.5f;
